@@ -17,7 +17,7 @@ const CONFIG = {
     doctorCredentials: "MD, FACS",
     doctorTitle: "Board-Certified Plastic Surgeon",
     doctorBio: "With over 26 years of experience, Dr. Kurtis W. Martin is widely respected and offers his patients the highest level of skill and artistry for plastic surgery in the Cincinnati and Greater Ohio area. Renowned for achieving natural, long-lasting results using modern rejuvenation techniques, Dr. Martin understands that plastic surgery is an art and a science that should bring out your individual beauty and enhance your confidence.",
-    doctorImage: "images/doctor-placeholder.jpg",
+    doctorImage: "images/doctor-portrait.png",
     
     // Practice Stats
     yearsExperience: "26+",
